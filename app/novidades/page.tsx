@@ -29,18 +29,18 @@ const posts = [
 
 export default function NovidadesPage() {
   return (
-    <main className="mx-auto w-full max-w-6xl px-6 py-16">
+    <main className="mx-auto w-full max-w-6xl bg-[#fbf6f6] px-6 py-16 text-slate-950">
       <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-600">Dia a dia da GTS</p>
-      <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-6xl">Novidades, bastidores e aprendizados</h1>
+      <h1 className="mt-4 text-4xl font-bold tracking-tight text-slate-950 md:text-6xl">Novidades, bastidores e aprendizados</h1>
       <p className="mt-6 max-w-3xl text-lg text-slate-600">
         Aqui entram os posts diários da GTS: cases reais, dores de PMEs, automação, sites que captam cliente e o que estamos construindo.
       </p>
 
       <section className="mt-12 grid gap-6 md:grid-cols-3">
         {posts.map((post) => (
-          <article key={post.title} className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <article key={post.title} className="rounded-3xl border border-slate-200 bg-white p-6 text-slate-950 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
             <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{post.date} · {post.category}</p>
-            <h2 className="mt-3 text-2xl font-bold leading-tight">{post.title}</h2>
+            <h2 className="mt-3 text-2xl font-bold leading-tight text-slate-950">{post.title}</h2>
             <p className="mt-4 text-slate-600">{post.text}</p>
           </article>
         ))}

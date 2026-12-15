@@ -44,6 +44,8 @@ export default function Navbar() {
             <Link href="/services" className="text-[13px] font-medium hover:text-blue-600 transition">Serviços</Link>
             <Link href="/systems" className="text-[13px] font-medium hover:text-blue-600 transition">Sistemas</Link>
             <Link href="/portfolio" className="text-[13px] font-medium hover:text-blue-600 transition">Portfólio</Link>
+            <Link href="/pme" className="text-[13px] font-medium hover:text-blue-600 transition">Para PMEs</Link>
+            <Link href="/novidades" className="text-[13px] font-medium hover:text-blue-600 transition">Novidades</Link>
 
             {/* Botão de Contact - Fino e Compacto */}
             <Link

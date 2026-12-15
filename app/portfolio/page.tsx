@@ -3,60 +3,6 @@ import { ExternalLink, MessageCircle, ArrowRight } from "lucide-react";
 // 1. Definição da base de dados dos 16 projetos do seu Portfólio
 const projects = [
   {
-    title: "Plataforma de Videoconferência",
-    link: "https://videocalling.hostgator-builder.site/",
-    category: "Comunicação",
-    img: "https://digitalnetbr.com.br/wp-content/uploads/2020/07/7349meio.png",
-  },
-  {
-    title: "BodyCar Automotiva",
-    link: "https://bodycar.hostgator-builder.site/",
-    category: "Automotivo",
-    img: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=800",
-  },
-  {
-    title: "Corpio Business",
-    link: "https://corpio.hostgator-builder.site/",
-    category: "Corporativo",
-    img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800",
-  },
-  {
-    title: "CarWash New",
-    link: "https://carwashnew.hostgator-builder.site/",
-    category: "Serviços",
-    img: "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?q=80&w=800",
-  },
-  {
-    title: "Gym Fit 2",
-    link: "https://gym2.hostgator-builder.site/",
-    category: "Fitness",
-    img: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800",
-  },
-  {
-    title: "CarParts Store",
-    link: "https://carparts.hostgator-builder.site/",
-    category: "E-commerce",
-    img: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800",
-  },
-  {
-    title: "Architekt Studio",
-    link: "https://architekt.hostgator-builder.site/",
-    category: "Arquitetura",
-    img: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=800",
-  },
-  {
-    title: "Business Advisors",
-    link: "https://advisors.hostgator-builder.site/",
-    category: "Consultoria",
-    img: "https://www.balaminut.com.br/img/paginas/g_capa%20setembro.jpg",
-  },
-  {
-    title: "Snow Removal",
-    link: "https://snowremoval.hostgator-builder.site/",
-    category: "Serviços",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQa4jhDgr6on2QnqgA37qdM-c4WwiKAh0BvQ&s",
-  },
-  {
     title: "Launch Podcast",
     link: "https://lounchpodcast.hostgator-builder.site/",
     category: "Mídia",

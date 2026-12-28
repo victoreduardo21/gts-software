@@ -33,6 +33,18 @@ const projects = [
     img: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800",
   },
   {
+    title: "Douglas Blum Advogados",
+    link: "https://douglas-blum.base44.app",
+    category: "Advocacia • Santos/SP",
+    img: "https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=800",
+  },
+  {
+    title: "3MRV Instalações",
+    link: "https://3mrv-fix-pro.base44.app",
+    category: "Elétrica e Hidráulica • São Paulo/SP",
+    img: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=800",
+  },
+  {
     title: "ZR Car Mecânico",
     link: "https://mecanico-ten.vercel.app/",
     category: "Automotivo",

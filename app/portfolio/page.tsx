@@ -21,6 +21,12 @@ const projects = [
     img: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=800",
   },
   {
+    title: "Salão de Beleza — Modelo Demonstrativo",
+    link: "https://site-salao-beleza-vert.vercel.app/",
+    category: "Salão de Beleza • Demonstrativo",
+    img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800",
+  },
+  {
     title: "ZR Car Mecânico",
     link: "https://mecanico-ten.vercel.app/",
     category: "Automotivo",

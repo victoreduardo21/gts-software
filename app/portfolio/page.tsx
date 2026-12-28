@@ -15,6 +15,12 @@ const projects = [
     img: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800",
   },
   {
+    title: "Barbearia — Modelo Demonstrativo",
+    link: "https://site-barbearia-teste-gts.vercel.app/",
+    category: "Barbearia • Demonstrativo",
+    img: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=800",
+  },
+  {
     title: "ZR Car Mecânico",
     link: "https://mecanico-ten.vercel.app/",
     category: "Automotivo",

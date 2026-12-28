@@ -27,6 +27,12 @@ const projects = [
     img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800",
   },
   {
+    title: "Advocacia — Modelo Demonstrativo",
+    link: "https://site-advocacia-mu-gold.vercel.app/",
+    category: "Advocacia • Demonstrativo",
+    img: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800",
+  },
+  {
     title: "ZR Car Mecânico",
     link: "https://mecanico-ten.vercel.app/",
     category: "Automotivo",
